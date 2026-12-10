@@ -71,3 +71,18 @@ def test_summarize_on_synthetic_predictions():
     assert o["heard_communication_success"] >= o["sentence_acc"]
     assert set(s["per_speaker"]) == {"F01", "M01", "M03"}
     assert s["auroc"]["posterior"] > 0.5
+
+
+def test_pick_dtype_defaults_and_override(monkeypatch):
+    from heard.asr import pick_dtype
+    monkeypatch.delenv("HEARD_DTYPE", raising=False)
+    assert pick_dtype("cpu") == torch.float32
+    assert pick_dtype("mps") == torch.float16
+    monkeypatch.setenv("HEARD_DTYPE", "fp32")
+    assert pick_dtype("mps") == torch.float32
+
+
+def test_nbest_whisper_casts_model_to_dtype(tiny):
+    from heard.asr import NBestWhisper
+    asr = NBestWhisper(tiny, object(), device="cpu", dtype=torch.float32)
+    assert asr.dtype == torch.float32 and next(asr.model.parameters()).dtype == torch.float32

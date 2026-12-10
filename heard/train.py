@@ -68,6 +68,8 @@ def fit(model, proc, items: list[tuple], out_dir: Path, *, epochs: float = 2.0, 
         sched.step()
         step += 1
         losses.append(acc)
+        if device == "mps" and step % 10 == 0:  # release cached buffers so long runs do not exhaust memory
+            torch.mps.empty_cache()
         if step == 1 or step % 20 == 0 or step == total:
             log(f"step {step}/{total}  loss {acc:.4f}  {time.time() - t0:.0f}s")
     out_dir.mkdir(parents=True, exist_ok=True)

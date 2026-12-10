@@ -77,6 +77,7 @@ step "5/9 목록·분할"
 
 M="$CACHE/manifest.csv"
 step "6/9 G1 기준선 (whisper-small)"
+rm -rf results/g1/_smoke  # 이전 실행(fp32, 메모리 부족으로 중단)의 스모크 결과는 버린다
 "$PYV" -m heard.evaluate --manifest "$M" --model openai/whisper-small --out results/g1/_smoke --max-per-speaker 4 --batch 4
 "$PYV" -m heard.evaluate --manifest "$M" --model openai/whisper-small --out results/g1/whisper-small --batch 8
 commit "G1: zero-shot whisper-small on prompt-disjoint TORGO folds"
