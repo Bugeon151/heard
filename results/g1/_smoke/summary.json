@@ -5,30 +5,30 @@
  "confidence_feature": "posterior",
  "overall": {
   "n": 32,
-  "wer": 1.0405,
-  "cer": 0.9268,
-  "sentence_acc": 0.3438,
-  "top3_acc": 0.3438,
-  "plain_wrong_message_rate": 0.6562,
+  "wer": 0.5946,
+  "cer": 0.3775,
+  "sentence_acc": 0.375,
+  "top3_acc": 0.4375,
+  "plain_wrong_message_rate": 0.625,
   "heard_coverage": 0.0,
   "heard_wrong_message_rate": 0.0,
-  "heard_communication_success": 0.3438
+  "heard_communication_success": 0.4375
  },
  "single_words": {
   "n": 27,
-  "wer": 1.9259,
-  "cer": 2.0333,
-  "sentence_acc": 0.3704,
-  "top3_acc": 0.3704,
-  "plain_wrong_message_rate": 0.6296,
+  "wer": 0.7407,
+  "cer": 0.4917,
+  "sentence_acc": 0.4074,
+  "top3_acc": 0.4815,
+  "plain_wrong_message_rate": 0.5926,
   "heard_coverage": 0.0,
   "heard_wrong_message_rate": 0.0,
-  "heard_communication_success": 0.3704
+  "heard_communication_success": 0.4815
  },
  "phrases": {
   "n": 5,
-  "wer": 0.5319,
-  "cer": 0.3617,
+  "wer": 0.5106,
+  "cer": 0.3191,
   "sentence_acc": 0.2,
   "top3_acc": 0.2,
   "plain_wrong_message_rate": 0.8,
@@ -39,19 +39,19 @@
  "per_speaker": {
   "F01": {
    "n": 4,
-   "wer": 0.8,
-   "cer": 0.6143,
+   "wer": 0.6667,
+   "cer": 0.5143,
    "sentence_acc": 0.25,
    "top3_acc": 0.25,
    "plain_wrong_message_rate": 0.75,
    "heard_coverage": 0.0,
    "heard_wrong_message_rate": 0.0,
    "heard_communication_success": 0.25,
-   "threshold": Infinity
+   "threshold": 1.0
   },
   "F03": {
    "n": 4,
-   "wer": 0.1429,
+   "wer": 0.2143,
    "cer": 0.1143,
    "sentence_acc": 0.5,
    "top3_acc": 0.5,
@@ -59,67 +59,67 @@
    "heard_coverage": 0.0,
    "heard_wrong_message_rate": 0.0,
    "heard_communication_success": 0.5,
-   "threshold": Infinity
+   "threshold": 1.0
   },
   "F04": {
    "n": 4,
-   "wer": 0.75,
-   "cer": 0.3333,
-   "sentence_acc": 0.25,
-   "top3_acc": 0.25,
-   "plain_wrong_message_rate": 0.75,
-   "heard_coverage": 0.0,
-   "heard_wrong_message_rate": 0.0,
-   "heard_communication_success": 0.25,
-   "threshold": Infinity
-  },
-  "M01": {
-   "n": 4,
-   "wer": 0.6667,
-   "cer": 0.3918,
-   "sentence_acc": 0.25,
-   "top3_acc": 0.25,
-   "plain_wrong_message_rate": 0.75,
-   "heard_coverage": 0.0,
-   "heard_wrong_message_rate": 0.0,
-   "heard_communication_success": 0.25,
-   "threshold": Infinity
-  },
-  "M02": {
-   "n": 4,
-   "wer": 0.8182,
-   "cer": 0.451,
-   "sentence_acc": 0.0,
-   "top3_acc": 0.0,
-   "plain_wrong_message_rate": 1.0,
-   "heard_coverage": 0.0,
-   "heard_wrong_message_rate": 0.0,
-   "heard_communication_success": 0.0,
-   "threshold": Infinity
-  },
-  "M03": {
-   "n": 4,
    "wer": 0.5,
-   "cer": 0.3125,
+   "cer": 0.2222,
    "sentence_acc": 0.5,
    "top3_acc": 0.5,
    "plain_wrong_message_rate": 0.5,
    "heard_coverage": 0.0,
    "heard_wrong_message_rate": 0.0,
    "heard_communication_success": 0.5,
-   "threshold": Infinity
+   "threshold": 1.0
   },
-  "M04": {
+  "M01": {
    "n": 4,
-   "wer": 9.0,
-   "cer": 10.1,
+   "wer": 0.7778,
+   "cer": 0.4124,
    "sentence_acc": 0.25,
    "top3_acc": 0.25,
    "plain_wrong_message_rate": 0.75,
    "heard_coverage": 0.0,
    "heard_wrong_message_rate": 0.0,
    "heard_communication_success": 0.25,
-   "threshold": Infinity
+   "threshold": 1.0
+  },
+  "M02": {
+   "n": 4,
+   "wer": 0.5455,
+   "cer": 0.2941,
+   "sentence_acc": 0.0,
+   "top3_acc": 0.0,
+   "plain_wrong_message_rate": 1.0,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.0,
+   "threshold": 1.0
+  },
+  "M03": {
+   "n": 4,
+   "wer": 0.5,
+   "cer": 0.3125,
+   "sentence_acc": 0.5,
+   "top3_acc": 1.0,
+   "plain_wrong_message_rate": 0.5,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 1.0,
+   "threshold": 1.0
+  },
+  "M04": {
+   "n": 4,
+   "wer": 1.5,
+   "cer": 1.1,
+   "sentence_acc": 0.25,
+   "top3_acc": 0.25,
+   "plain_wrong_message_rate": 0.75,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.25,
+   "threshold": 1.0
   },
   "M05": {
    "n": 4,
@@ -135,38 +135,178 @@
   }
  },
  "auroc": {
-  "posterior": 0.5,
-  "margin": 0.5,
-  "logprob": 0.6494
+  "posterior": 0.7792,
+  "margin": 0.7875,
+  "logprob": 0.7458
  },
  "ci95": {
   "plain_wrong_message_rate": [
-   0.49921875000000004,
-   0.8125
+   0.4375,
+   0.78125
   ],
   "heard_wrong_message_rate": [
    0.0,
    0.0
   ],
   "heard_communication_success": [
-   0.1875,
-   0.5007812499999957
+   0.28046875000000004,
+   0.5945312499999957
   ]
  },
  "risk_coverage_pooled": [
   {
-   "threshold": 1.0,
+   "threshold": 0.208415,
    "coverage": 1.0,
-   "auto_precision": 0.34375,
-   "wrong_message_rate": 0.65625,
-   "communication_success": 0.34375
+   "auto_precision": 0.375,
+   "wrong_message_rate": 0.625,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.2239066,
+   "coverage": 0.9375,
+   "auto_precision": 0.4,
+   "wrong_message_rate": 0.5625,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.2359372,
+   "coverage": 0.875,
+   "auto_precision": 0.42857142857142855,
+   "wrong_message_rate": 0.5,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.28350345000000005,
+   "coverage": 0.84375,
+   "auto_precision": 0.4444444444444444,
+   "wrong_message_rate": 0.46875,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.3333532,
+   "coverage": 0.78125,
+   "auto_precision": 0.48,
+   "wrong_message_rate": 0.40625,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.3899215,
+   "coverage": 0.75,
+   "auto_precision": 0.5,
+   "wrong_message_rate": 0.375,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.4216607,
+   "coverage": 0.6875,
+   "auto_precision": 0.5,
+   "wrong_message_rate": 0.34375,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.44518335000000003,
+   "coverage": 0.65625,
+   "auto_precision": 0.5238095238095238,
+   "wrong_message_rate": 0.3125,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.4575448,
+   "coverage": 0.59375,
+   "auto_precision": 0.5263157894736842,
+   "wrong_message_rate": 0.28125,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.48291825,
+   "coverage": 0.5625,
+   "auto_precision": 0.5555555555555556,
+   "wrong_message_rate": 0.25,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.505196,
+   "coverage": 0.5,
+   "auto_precision": 0.5625,
+   "wrong_message_rate": 0.21875,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.53734085,
+   "coverage": 0.4375,
+   "auto_precision": 0.5714285714285714,
+   "wrong_message_rate": 0.1875,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.548566,
+   "coverage": 0.40625,
+   "auto_precision": 0.6153846153846154,
+   "wrong_message_rate": 0.15625,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.5680895,
+   "coverage": 0.34375,
+   "auto_precision": 0.6363636363636364,
+   "wrong_message_rate": 0.125,
+   "communication_success": 0.375
+  },
+  {
+   "threshold": 0.619181,
+   "coverage": 0.3125,
+   "auto_precision": 0.7,
+   "wrong_message_rate": 0.09375,
+   "communication_success": 0.40625
+  },
+  {
+   "threshold": 0.62837375,
+   "coverage": 0.25,
+   "auto_precision": 0.625,
+   "wrong_message_rate": 0.09375,
+   "communication_success": 0.40625
+  },
+  {
+   "threshold": 0.7363028,
+   "coverage": 0.21875,
+   "auto_precision": 0.7142857142857143,
+   "wrong_message_rate": 0.0625,
+   "communication_success": 0.40625
+  },
+  {
+   "threshold": 0.7751745999999999,
+   "coverage": 0.15625,
+   "auto_precision": 0.6,
+   "wrong_message_rate": 0.0625,
+   "communication_success": 0.40625
+  },
+  {
+   "threshold": 0.793568,
+   "coverage": 0.125,
+   "auto_precision": 0.5,
+   "wrong_message_rate": 0.0625,
+   "communication_success": 0.40625
+  },
+  {
+   "threshold": 0.8714086500000002,
+   "coverage": 0.0625,
+   "auto_precision": 0.5,
+   "wrong_message_rate": 0.03125,
+   "communication_success": 0.40625
+  },
+  {
+   "threshold": 1.0,
+   "coverage": 0.03125,
+   "auto_precision": 1.0,
+   "wrong_message_rate": 0.0,
+   "communication_success": 0.4375
   }
  ],
  "at_pooled_threshold": {
-  "threshold": Infinity,
-  "coverage": 0.0,
-  "auto_precision": NaN,
+  "threshold": 1.0,
+  "coverage": 0.03125,
+  "auto_precision": 1.0,
   "wrong_message_rate": 0.0,
-  "communication_success": 0.34375
+  "communication_success": 0.4375
  }
 }
