@@ -1,0 +1,172 @@
+{
+ "n": 32,
+ "k": 3,
+ "target_precision": 0.95,
+ "confidence_feature": "posterior",
+ "overall": {
+  "n": 32,
+  "wer": 1.0405,
+  "cer": 0.9268,
+  "sentence_acc": 0.3438,
+  "top3_acc": 0.3438,
+  "plain_wrong_message_rate": 0.6562,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.3438
+ },
+ "single_words": {
+  "n": 27,
+  "wer": 1.9259,
+  "cer": 2.0333,
+  "sentence_acc": 0.3704,
+  "top3_acc": 0.3704,
+  "plain_wrong_message_rate": 0.6296,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.3704
+ },
+ "phrases": {
+  "n": 5,
+  "wer": 0.5319,
+  "cer": 0.3617,
+  "sentence_acc": 0.2,
+  "top3_acc": 0.2,
+  "plain_wrong_message_rate": 0.8,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.2
+ },
+ "per_speaker": {
+  "F01": {
+   "n": 4,
+   "wer": 0.8,
+   "cer": 0.6143,
+   "sentence_acc": 0.25,
+   "top3_acc": 0.25,
+   "plain_wrong_message_rate": 0.75,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.25,
+   "threshold": Infinity
+  },
+  "F03": {
+   "n": 4,
+   "wer": 0.1429,
+   "cer": 0.1143,
+   "sentence_acc": 0.5,
+   "top3_acc": 0.5,
+   "plain_wrong_message_rate": 0.5,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.5,
+   "threshold": Infinity
+  },
+  "F04": {
+   "n": 4,
+   "wer": 0.75,
+   "cer": 0.3333,
+   "sentence_acc": 0.25,
+   "top3_acc": 0.25,
+   "plain_wrong_message_rate": 0.75,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.25,
+   "threshold": Infinity
+  },
+  "M01": {
+   "n": 4,
+   "wer": 0.6667,
+   "cer": 0.3918,
+   "sentence_acc": 0.25,
+   "top3_acc": 0.25,
+   "plain_wrong_message_rate": 0.75,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.25,
+   "threshold": Infinity
+  },
+  "M02": {
+   "n": 4,
+   "wer": 0.8182,
+   "cer": 0.451,
+   "sentence_acc": 0.0,
+   "top3_acc": 0.0,
+   "plain_wrong_message_rate": 1.0,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.0,
+   "threshold": Infinity
+  },
+  "M03": {
+   "n": 4,
+   "wer": 0.5,
+   "cer": 0.3125,
+   "sentence_acc": 0.5,
+   "top3_acc": 0.5,
+   "plain_wrong_message_rate": 0.5,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.5,
+   "threshold": Infinity
+  },
+  "M04": {
+   "n": 4,
+   "wer": 9.0,
+   "cer": 10.1,
+   "sentence_acc": 0.25,
+   "top3_acc": 0.25,
+   "plain_wrong_message_rate": 0.75,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.25,
+   "threshold": Infinity
+  },
+  "M05": {
+   "n": 4,
+   "wer": 0.25,
+   "cer": 0.3077,
+   "sentence_acc": 0.75,
+   "top3_acc": 0.75,
+   "plain_wrong_message_rate": 0.25,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.75,
+   "threshold": Infinity
+  }
+ },
+ "auroc": {
+  "posterior": 0.5,
+  "margin": 0.5,
+  "logprob": 0.6494
+ },
+ "ci95": {
+  "plain_wrong_message_rate": [
+   0.49921875000000004,
+   0.8125
+  ],
+  "heard_wrong_message_rate": [
+   0.0,
+   0.0
+  ],
+  "heard_communication_success": [
+   0.1875,
+   0.5007812499999957
+  ]
+ },
+ "risk_coverage_pooled": [
+  {
+   "threshold": 1.0,
+   "coverage": 1.0,
+   "auto_precision": 0.34375,
+   "wrong_message_rate": 0.65625,
+   "communication_success": 0.34375
+  }
+ ],
+ "at_pooled_threshold": {
+  "threshold": Infinity,
+  "coverage": 0.0,
+  "auto_precision": NaN,
+  "wrong_message_rate": 0.0,
+  "communication_success": 0.34375
+ }
+}

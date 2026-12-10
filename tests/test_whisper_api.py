@@ -86,3 +86,32 @@ def test_nbest_whisper_casts_model_to_dtype(tiny):
     from heard.asr import NBestWhisper
     asr = NBestWhisper(tiny, object(), device="cpu", dtype=torch.float32)
     assert asr.dtype == torch.float32 and next(asr.model.parameters()).dtype == torch.float32
+
+
+def test_beam_search_returns_distinct_hypotheses(tiny):
+    from heard.asr import beam_search
+    beams = 4
+    torch.manual_seed(1)
+    feats = torch.randn(2, 80, 3000)
+    with torch.inference_mode():
+        out = beam_search(tiny, feats, beams, max_new_tokens=6)
+    assert out.sequences.shape[0] == 2 * beams and out.sequences_scores.shape == (2 * beams,)
+    for i in range(2):  # Whisper's own generate() returned copies of one hypothesis; plain beam search must not
+        assert len({tuple(s.tolist()) for s in out.sequences[i * beams:(i + 1) * beams]}) == beams
+
+
+def test_punctuation_detection_and_token_ids():
+    from heard.asr import is_punctuation, punctuation_token_ids
+    assert is_punctuation(" .") and is_punctuation("?!") and is_punctuation(" \u266a")
+    assert not any(is_punctuation(s) for s in (" up", "'", "don't", " ", "", " 7"))
+
+    class Tok:
+        @staticmethod
+        def get_vocab():
+            return {"<|en|>": 0, ".": 1, "\u0120up": 2, "!": 3, "'": 4}
+
+        @staticmethod
+        def convert_tokens_to_string(t):
+            return t[0].replace("\u0120", " ")
+
+    assert punctuation_token_ids(Tok()) == [1, 3]

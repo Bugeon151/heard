@@ -77,8 +77,18 @@ step "5/9 목록·분할"
 
 M="$CACHE/manifest.csv"
 step "6/9 G1 기준선 (whisper-small)"
-rm -rf results/g1/_smoke  # 이전 실행(fp32, 메모리 부족으로 중단)의 스모크 결과는 버린다
+# 디코더가 바뀌면(후보가 모두 같은 문장으로 나오던 Whisper 내장 generate → 일반 빔 탐색) 이전 결과는 버린다
+DEC="beam_search_v2"
+if [ "$(cat results/DECODER 2>/dev/null)" != "$DEC" ]; then rm -rf results/g1 results/g2; echo "$DEC" > results/DECODER; fi
+rm -rf results/g1/_smoke
 "$PYV" -m heard.evaluate --manifest "$M" --model openai/whisper-small --out results/g1/_smoke --max-per-speaker 4 --batch 4
+"$PYV" - <<'PY'
+import json
+rows = [json.loads(line) for line in open("results/g1/_smoke/predictions.jsonl")]
+multi = sum(len(r["nbest"]) > 1 for r in rows) / len(rows)
+print(f"n-best check: {multi:.0%} of {len(rows)} smoke utterances have 2+ distinct candidates")
+raise SystemExit(0 if multi >= 0.5 else "n-best collapsed: stop and fix decoding")
+PY
 "$PYV" -m heard.evaluate --manifest "$M" --model openai/whisper-small --out results/g1/whisper-small --batch 8
 commit "G1: zero-shot whisper-small on prompt-disjoint TORGO folds"
 
