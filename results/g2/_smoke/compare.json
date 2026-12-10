@@ -1,0 +1,24 @@
+{
+ "base": {
+  "n": 4,
+  "wer": 0.6667,
+  "cer": 0.4857,
+  "sentence_acc": 0.25,
+  "top3_acc": 0.25,
+  "plain_wrong_message_rate": 0.75,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.25
+ },
+ "k10": {
+  "n": 4,
+  "wer": 0.6667,
+  "cer": 0.4714,
+  "sentence_acc": 0.25,
+  "top3_acc": 0.5,
+  "plain_wrong_message_rate": 0.75,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.5
+ }
+}

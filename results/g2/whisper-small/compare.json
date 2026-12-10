@@ -1,0 +1,57 @@
+{
+ "zero-shot": {
+  "n": 1258,
+  "wer": 0.4826,
+  "cer": 0.2984,
+  "sentence_acc": 0.3776,
+  "top3_acc": 0.4952,
+  "plain_wrong_message_rate": 0.6224,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.4952
+ },
+ "base": {
+  "n": 1258,
+  "wer": 0.4307,
+  "cer": 0.2591,
+  "sentence_acc": 0.438,
+  "top3_acc": 0.6264,
+  "plain_wrong_message_rate": 0.562,
+  "heard_coverage": 0.0048,
+  "heard_wrong_message_rate": 0.0024,
+  "heard_communication_success": 0.6256
+ },
+ "k10": {
+  "n": 1258,
+  "wer": 0.6292,
+  "cer": 0.4378,
+  "sentence_acc": 0.4539,
+  "top3_acc": 0.632,
+  "plain_wrong_message_rate": 0.5461,
+  "heard_coverage": 0.0032,
+  "heard_wrong_message_rate": 0.0008,
+  "heard_communication_success": 0.6312
+ },
+ "k25": {
+  "n": 1258,
+  "wer": 0.684,
+  "cer": 0.4886,
+  "sentence_acc": 0.4642,
+  "top3_acc": 0.6518,
+  "plain_wrong_message_rate": 0.5358,
+  "heard_coverage": 0.0072,
+  "heard_wrong_message_rate": 0.0008,
+  "heard_communication_success": 0.6518
+ },
+ "k50": {
+  "n": 1258,
+  "wer": 0.8433,
+  "cer": 0.6455,
+  "sentence_acc": 0.4897,
+  "top3_acc": 0.6653,
+  "plain_wrong_message_rate": 0.5103,
+  "heard_coverage": 0.0087,
+  "heard_wrong_message_rate": 0.0008,
+  "heard_communication_success": 0.6653
+ }
+}

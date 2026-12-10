@@ -1,0 +1,312 @@
+{
+ "n": 1258,
+ "k": 3,
+ "target_precision": 0.95,
+ "confidence_feature": "posterior",
+ "overall": {
+  "n": 1258,
+  "wer": 0.6292,
+  "cer": 0.4378,
+  "sentence_acc": 0.4539,
+  "top3_acc": 0.632,
+  "plain_wrong_message_rate": 0.5461,
+  "heard_coverage": 0.0032,
+  "heard_wrong_message_rate": 0.0008,
+  "heard_communication_success": 0.6312
+ },
+ "single_words": {
+  "n": 957,
+  "wer": 0.5047,
+  "cer": 0.2889,
+  "sentence_acc": 0.4995,
+  "top3_acc": 0.7064,
+  "plain_wrong_message_rate": 0.5005,
+  "heard_coverage": 0.0021,
+  "heard_wrong_message_rate": 0.001,
+  "heard_communication_success": 0.7053
+ },
+ "phrases": {
+  "n": 301,
+  "wer": 0.6833,
+  "cer": 0.4905,
+  "sentence_acc": 0.309,
+  "top3_acc": 0.3953,
+  "plain_wrong_message_rate": 0.691,
+  "heard_coverage": 0.0066,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.3953
+ },
+ "per_speaker": {
+  "F01": {
+   "n": 44,
+   "wer": 0.5714,
+   "cer": 0.3996,
+   "sentence_acc": 0.3636,
+   "top3_acc": 0.4545,
+   "plain_wrong_message_rate": 0.6364,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.4545,
+   "threshold": 1.0
+  },
+  "F03": {
+   "n": 224,
+   "wer": 0.4801,
+   "cer": 0.2982,
+   "sentence_acc": 0.4598,
+   "top3_acc": 0.6473,
+   "plain_wrong_message_rate": 0.5402,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.6473,
+   "threshold": 1.0
+  },
+  "F04": {
+   "n": 168,
+   "wer": 0.7932,
+   "cer": 0.6349,
+   "sentence_acc": 0.7083,
+   "top3_acc": 0.8929,
+   "plain_wrong_message_rate": 0.2917,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.8929,
+   "threshold": 1.0
+  },
+  "M01": {
+   "n": 157,
+   "wer": 0.6015,
+   "cer": 0.4254,
+   "sentence_acc": 0.3758,
+   "top3_acc": 0.5732,
+   "plain_wrong_message_rate": 0.6242,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.5732,
+   "threshold": 1.0
+  },
+  "M02": {
+   "n": 155,
+   "wer": 0.9741,
+   "cer": 0.6919,
+   "sentence_acc": 0.2774,
+   "top3_acc": 0.4581,
+   "plain_wrong_message_rate": 0.7226,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.4581,
+   "threshold": 1.0
+  },
+  "M03": {
+   "n": 164,
+   "wer": 0.065,
+   "cer": 0.0289,
+   "sentence_acc": 0.8476,
+   "top3_acc": 0.9756,
+   "plain_wrong_message_rate": 0.1524,
+   "heard_coverage": 0.0244,
+   "heard_wrong_message_rate": 0.0061,
+   "heard_communication_success": 0.9695,
+   "threshold": 0.982839
+  },
+  "M04": {
+   "n": 160,
+   "wer": 0.7325,
+   "cer": 0.4777,
+   "sentence_acc": 0.1562,
+   "top3_acc": 0.3312,
+   "plain_wrong_message_rate": 0.8438,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.3312,
+   "threshold": 1.0
+  },
+  "M05": {
+   "n": 186,
+   "wer": 0.7887,
+   "cer": 0.5338,
+   "sentence_acc": 0.3602,
+   "top3_acc": 0.5699,
+   "plain_wrong_message_rate": 0.6398,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.5699,
+   "threshold": 1.0
+  }
+ },
+ "auroc": {
+  "posterior": 0.7819,
+  "margin": 0.7761,
+  "logprob": 0.7192
+ },
+ "ci95": {
+  "plain_wrong_message_rate": [
+   0.5182829888712241,
+   0.5763116057233705
+  ],
+  "heard_wrong_message_rate": [
+   0.0,
+   0.0023847376788553257
+  ],
+  "heard_communication_success": [
+   0.6025437201907791,
+   0.6581875993640699
+  ]
+ },
+ "risk_coverage_pooled": [
+  {
+   "threshold": 0.201247,
+   "coverage": 1.0,
+   "auto_precision": 0.4538950715421304,
+   "wrong_message_rate": 0.5461049284578696,
+   "communication_success": 0.4538950715421304
+  },
+  {
+   "threshold": 0.2291082,
+   "coverage": 0.9499205087440381,
+   "auto_precision": 0.4769874476987448,
+   "wrong_message_rate": 0.4968203497615262,
+   "communication_success": 0.4562798092209857
+  },
+  {
+   "threshold": 0.2481326,
+   "coverage": 0.8998410174880763,
+   "auto_precision": 0.4991166077738516,
+   "wrong_message_rate": 0.4507154213036566,
+   "communication_success": 0.4594594594594595
+  },
+  {
+   "threshold": 0.2736881,
+   "coverage": 0.8497615262321144,
+   "auto_precision": 0.5173058933582788,
+   "wrong_message_rate": 0.41017488076311603,
+   "communication_success": 0.46502384737678853
+  },
+  {
+   "threshold": 0.293078,
+   "coverage": 0.7996820349761526,
+   "auto_precision": 0.5347912524850894,
+   "wrong_message_rate": 0.37201907790143085,
+   "communication_success": 0.4713831478537361
+  },
+  {
+   "threshold": 0.32549375,
+   "coverage": 0.7496025437201908,
+   "auto_precision": 0.5577942735949099,
+   "wrong_message_rate": 0.3314785373608903,
+   "communication_success": 0.4793322734499205
+  },
+  {
+   "threshold": 0.3545762,
+   "coverage": 0.699523052464229,
+   "auto_precision": 0.5806818181818182,
+   "wrong_message_rate": 0.2933227344992051,
+   "communication_success": 0.49205087440381556
+  },
+  {
+   "threshold": 0.38282495,
+   "coverage": 0.6502384737678856,
+   "auto_precision": 0.6039119804400978,
+   "wrong_message_rate": 0.2575516693163752,
+   "communication_success": 0.5103338632750397
+  },
+  {
+   "threshold": 0.412592,
+   "coverage": 0.6001589825119237,
+   "auto_precision": 0.6211920529801325,
+   "wrong_message_rate": 0.2273449920508744,
+   "communication_success": 0.5230524642289348
+  },
+  {
+   "threshold": 0.44425425,
+   "coverage": 0.5500794912559619,
+   "auto_precision": 0.6502890173410405,
+   "wrong_message_rate": 0.19236883942766295,
+   "communication_success": 0.5373608903020668
+  },
+  {
+   "threshold": 0.48209599999999997,
+   "coverage": 0.5,
+   "auto_precision": 0.6677265500794912,
+   "wrong_message_rate": 0.16613672496025436,
+   "communication_success": 0.5461049284578696
+  },
+  {
+   "threshold": 0.5221079,
+   "coverage": 0.44992050874403816,
+   "auto_precision": 0.6819787985865724,
+   "wrong_message_rate": 0.14308426073131955,
+   "communication_success": 0.5596184419713831
+  },
+  {
+   "threshold": 0.5578276000000003,
+   "coverage": 0.3998410174880763,
+   "auto_precision": 0.6998011928429424,
+   "wrong_message_rate": 0.12003179650238474,
+   "communication_success": 0.5699523052464229
+  },
+  {
+   "threshold": 0.6088624,
+   "coverage": 0.3497615262321145,
+   "auto_precision": 0.7227272727272728,
+   "wrong_message_rate": 0.09697933227344992,
+   "communication_success": 0.5779014308426074
+  },
+  {
+   "threshold": 0.6446332000000001,
+   "coverage": 0.3004769475357711,
+   "auto_precision": 0.7513227513227513,
+   "wrong_message_rate": 0.07472178060413355,
+   "communication_success": 0.5874403815580286
+  },
+  {
+   "threshold": 0.6943965,
+   "coverage": 0.2503974562798092,
+   "auto_precision": 0.7746031746031746,
+   "wrong_message_rate": 0.05643879173290938,
+   "communication_success": 0.595389507154213
+  },
+  {
+   "threshold": 0.7502802000000001,
+   "coverage": 0.20031796502384738,
+   "auto_precision": 0.7857142857142857,
+   "wrong_message_rate": 0.04292527821939587,
+   "communication_success": 0.6049284578696343
+  },
+  {
+   "threshold": 0.8097281000000002,
+   "coverage": 0.15023847376788554,
+   "auto_precision": 0.8148148148148148,
+   "wrong_message_rate": 0.02782193958664547,
+   "communication_success": 0.6144674085850557
+  },
+  {
+   "threshold": 0.8576459,
+   "coverage": 0.10015898251192369,
+   "auto_precision": 0.8095238095238095,
+   "wrong_message_rate": 0.019077901430842606,
+   "communication_success": 0.6200317965023847
+  },
+  {
+   "threshold": 0.9147338,
+   "coverage": 0.050079491255961846,
+   "auto_precision": 0.8412698412698413,
+   "wrong_message_rate": 0.00794912559618442,
+   "communication_success": 0.6279809220985691
+  },
+  {
+   "threshold": 1.0,
+   "coverage": 0.001589825119236884,
+   "auto_precision": 1.0,
+   "wrong_message_rate": 0.0,
+   "communication_success": 0.6319554848966613
+  }
+ ],
+ "at_pooled_threshold": {
+  "threshold": 1.0,
+  "coverage": 0.001589825119236884,
+  "auto_precision": 1.0,
+  "wrong_message_rate": 0.0,
+  "communication_success": 0.6319554848966613
+ }
+}
