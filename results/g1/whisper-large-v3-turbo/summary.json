@@ -1,0 +1,312 @@
+{
+ "n": 1258,
+ "k": 3,
+ "target_precision": 0.95,
+ "confidence_feature": "posterior",
+ "overall": {
+  "n": 1258,
+  "wer": 0.4091,
+  "cer": 0.2568,
+  "sentence_acc": 0.4086,
+  "top3_acc": 0.5246,
+  "plain_wrong_message_rate": 0.5914,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.5246
+ },
+ "single_words": {
+  "n": 957,
+  "wer": 0.7126,
+  "cer": 0.5146,
+  "sentence_acc": 0.4013,
+  "top3_acc": 0.5183,
+  "plain_wrong_message_rate": 0.5987,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.5183
+ },
+ "phrases": {
+  "n": 301,
+  "wer": 0.2771,
+  "cer": 0.1656,
+  "sentence_acc": 0.4319,
+  "top3_acc": 0.5449,
+  "plain_wrong_message_rate": 0.5681,
+  "heard_coverage": 0.0,
+  "heard_wrong_message_rate": 0.0,
+  "heard_communication_success": 0.5449
+ },
+ "per_speaker": {
+  "F01": {
+   "n": 44,
+   "wer": 0.6837,
+   "cer": 0.4644,
+   "sentence_acc": 0.1136,
+   "top3_acc": 0.1364,
+   "plain_wrong_message_rate": 0.8864,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.1364,
+   "threshold": Infinity
+  },
+  "F03": {
+   "n": 224,
+   "wer": 0.2953,
+   "cer": 0.1667,
+   "sentence_acc": 0.4375,
+   "top3_acc": 0.5848,
+   "plain_wrong_message_rate": 0.5625,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.5848,
+   "threshold": Infinity
+  },
+  "F04": {
+   "n": 168,
+   "wer": 0.1045,
+   "cer": 0.0461,
+   "sentence_acc": 0.7619,
+   "top3_acc": 0.9167,
+   "plain_wrong_message_rate": 0.2381,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.9167,
+   "threshold": Infinity
+  },
+  "M01": {
+   "n": 157,
+   "wer": 0.6658,
+   "cer": 0.4238,
+   "sentence_acc": 0.1975,
+   "top3_acc": 0.2803,
+   "plain_wrong_message_rate": 0.8025,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.2803,
+   "threshold": Infinity
+  },
+  "M02": {
+   "n": 155,
+   "wer": 0.5207,
+   "cer": 0.3309,
+   "sentence_acc": 0.2516,
+   "top3_acc": 0.3419,
+   "plain_wrong_message_rate": 0.7484,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.3419,
+   "threshold": Infinity
+  },
+  "M03": {
+   "n": 164,
+   "wer": 0.0625,
+   "cer": 0.0329,
+   "sentence_acc": 0.8537,
+   "top3_acc": 0.9573,
+   "plain_wrong_message_rate": 0.1463,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.9573,
+   "threshold": Infinity
+  },
+  "M04": {
+   "n": 160,
+   "wer": 0.8024,
+   "cer": 0.5367,
+   "sentence_acc": 0.0938,
+   "top3_acc": 0.2,
+   "plain_wrong_message_rate": 0.9062,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.2,
+   "threshold": Infinity
+  },
+  "M05": {
+   "n": 186,
+   "wer": 0.4142,
+   "cer": 0.2757,
+   "sentence_acc": 0.3118,
+   "top3_acc": 0.4462,
+   "plain_wrong_message_rate": 0.6882,
+   "heard_coverage": 0.0,
+   "heard_wrong_message_rate": 0.0,
+   "heard_communication_success": 0.4462,
+   "threshold": Infinity
+  }
+ },
+ "auroc": {
+  "posterior": 0.7962,
+  "margin": 0.7849,
+  "logprob": 0.7426
+ },
+ "ci95": {
+  "plain_wrong_message_rate": [
+   0.5635930047694754,
+   0.6192368839427663
+  ],
+  "heard_wrong_message_rate": [
+   0.0,
+   0.0
+  ],
+  "heard_communication_success": [
+   0.4984101748807631,
+   0.5524642289348172
+  ]
+ },
+ "risk_coverage_pooled": [
+  {
+   "threshold": 0.202119,
+   "coverage": 1.0,
+   "auto_precision": 0.40858505564387915,
+   "wrong_message_rate": 0.5914149443561209,
+   "communication_success": 0.40858505564387915
+  },
+  {
+   "threshold": 0.22063275000000002,
+   "coverage": 0.9499205087440381,
+   "auto_precision": 0.42845188284518826,
+   "wrong_message_rate": 0.5429252782193958,
+   "communication_success": 0.4093799682034976
+  },
+  {
+   "threshold": 0.2437001,
+   "coverage": 0.8998410174880763,
+   "auto_precision": 0.4496466431095406,
+   "wrong_message_rate": 0.49523052464228934,
+   "communication_success": 0.4133545310015898
+  },
+  {
+   "threshold": 0.27033830000000003,
+   "coverage": 0.8497615262321144,
+   "auto_precision": 0.4686623012160898,
+   "wrong_message_rate": 0.45151033386327505,
+   "communication_success": 0.41812400635930047
+  },
+  {
+   "threshold": 0.3143108,
+   "coverage": 0.7996820349761526,
+   "auto_precision": 0.4870775347912525,
+   "wrong_message_rate": 0.41017488076311603,
+   "communication_success": 0.4205087440381558
+  },
+  {
+   "threshold": 0.3865865,
+   "coverage": 0.7496025437201908,
+   "auto_precision": 0.5100742311770944,
+   "wrong_message_rate": 0.3672496025437202,
+   "communication_success": 0.4292527821939587
+  },
+  {
+   "threshold": 0.4219113000000001,
+   "coverage": 0.699523052464229,
+   "auto_precision": 0.5329545454545455,
+   "wrong_message_rate": 0.3267090620031797,
+   "communication_success": 0.4364069952305246
+  },
+  {
+   "threshold": 0.4452081,
+   "coverage": 0.6502384737678856,
+   "auto_precision": 0.558679706601467,
+   "wrong_message_rate": 0.28696343402225755,
+   "communication_success": 0.4467408585055644
+  },
+  {
+   "threshold": 0.4723772,
+   "coverage": 0.6001589825119237,
+   "auto_precision": 0.5814569536423841,
+   "wrong_message_rate": 0.25119236883942764,
+   "communication_success": 0.4562798092209857
+  },
+  {
+   "threshold": 0.49693935,
+   "coverage": 0.5500794912559619,
+   "auto_precision": 0.5924855491329479,
+   "wrong_message_rate": 0.22416534181240064,
+   "communication_success": 0.46025437201907793
+  },
+  {
+   "threshold": 0.5315485,
+   "coverage": 0.5,
+   "auto_precision": 0.6120826709062003,
+   "wrong_message_rate": 0.19395866454689983,
+   "communication_success": 0.47058823529411764
+  },
+  {
+   "threshold": 0.5664148,
+   "coverage": 0.44992050874403816,
+   "auto_precision": 0.6413427561837456,
+   "wrong_message_rate": 0.16136724960254373,
+   "communication_success": 0.4825119236883943
+  },
+  {
+   "threshold": 0.6100082,
+   "coverage": 0.3998410174880763,
+   "auto_precision": 0.6640159045725647,
+   "wrong_message_rate": 0.1343402225755167,
+   "communication_success": 0.4888712241653418
+  },
+  {
+   "threshold": 0.6423291000000001,
+   "coverage": 0.3497615262321145,
+   "auto_precision": 0.7068181818181818,
+   "wrong_message_rate": 0.10254372019077901,
+   "communication_success": 0.4968203497615262
+  },
+  {
+   "threshold": 0.6807619000000001,
+   "coverage": 0.3004769475357711,
+   "auto_precision": 0.716931216931217,
+   "wrong_message_rate": 0.08505564387917329,
+   "communication_success": 0.5047694753577107
+  },
+  {
+   "threshold": 0.72116125,
+   "coverage": 0.2503974562798092,
+   "auto_precision": 0.7365079365079366,
+   "wrong_message_rate": 0.06597774244833068,
+   "communication_success": 0.5095389507154213
+  },
+  {
+   "threshold": 0.7619484,
+   "coverage": 0.20031796502384738,
+   "auto_precision": 0.7817460317460317,
+   "wrong_message_rate": 0.04372019077901431,
+   "communication_success": 0.5158982511923689
+  },
+  {
+   "threshold": 0.79969645,
+   "coverage": 0.15023847376788554,
+   "auto_precision": 0.8359788359788359,
+   "wrong_message_rate": 0.0246422893481717,
+   "communication_success": 0.5206677265500795
+  },
+  {
+   "threshold": 0.8348253999999999,
+   "coverage": 0.10015898251192369,
+   "auto_precision": 0.8571428571428571,
+   "wrong_message_rate": 0.014308426073131956,
+   "communication_success": 0.5206677265500795
+  },
+  {
+   "threshold": 0.8809803000000003,
+   "coverage": 0.050079491255961846,
+   "auto_precision": 0.8571428571428571,
+   "wrong_message_rate": 0.007154213036565978,
+   "communication_success": 0.5222575516693164
+  },
+  {
+   "threshold": 1.0,
+   "coverage": 0.00794912559618442,
+   "auto_precision": 0.8,
+   "wrong_message_rate": 0.001589825119236884,
+   "communication_success": 0.5246422893481717
+  }
+ ],
+ "at_pooled_threshold": {
+  "threshold": Infinity,
+  "coverage": 0.0,
+  "auto_precision": NaN,
+  "wrong_message_rate": 0.0,
+  "communication_success": 0.5246422893481717
+ }
+}
