@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heard</title>
+<meta name="description" content="Speech recognition for dysarthric speech that asks before it guesses.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <span class="brand">Heard</span>
+  <nav role="tablist" aria-label="Views">
+    <button role="tab" data-view="talk" aria-selected="true">Talk</button>
+    <button role="tab" data-view="partner" aria-selected="false">Partner</button>
+    <button role="tab" data-view="verify" aria-selected="false">Verify</button>
+  </nav>
+</header>
+
+<main>
+  <section id="talk" class="view" aria-labelledby="talk-title">
+    <h1 id="talk-title" class="sr-only">Talk</h1>
+    <div class="stage">
+      <button id="mic" class="mic" aria-describedby="status"><span id="mic-label">Tap to talk</span></button>
+      <p id="status" class="status" aria-live="polite">Heard only speaks for you when it is sure. Otherwise it asks.</p>
+    </div>
+
+    <div id="result" aria-live="polite"></div>
+
+    <label class="toggle"><input type="checkbox" id="speak" checked> Read sent sentences aloud</label>
+
+    <section class="history" aria-labelledby="history-title">
+      <h2 id="history-title">Sent so far</h2>
+      <ol id="history"><li class="empty">Nothing sent yet.</li></ol>
+    </section>
+  </section>
+
+  <section id="partner" class="view" hidden aria-labelledby="partner-title">
+    <h1 id="partner-title" class="sr-only">Partner view</h1>
+    <p id="partner-text" class="partner-text">Nothing sent yet.</p>
+    <div class="row">
+      <button id="flip" class="quiet">Flip for the person across from you</button>
+      <button id="say" class="quiet">Read aloud</button>
+    </div>
+  </section>
+
+  <section id="verify" class="view" hidden aria-labelledby="verify-title">
+    <h1 id="verify-title">How often does it put the wrong words in your mouth?</h1>
+    <p id="verify-lead" class="lead">Numbers appear here after the evaluation runs.</p>
+    <div id="verify-table"></div>
+    <p class="note">Every number is measured on speakers the model never trained on and on sentences it never saw.
+      Each speaker's send threshold is set using the other speakers only. Data: TORGO dysarthric speech database, University of Toronto.</p>
+  </section>
+</main>
+
+<template id="tpl-sent">
+  <div class="card sent">
+    <p class="state">Sent</p>
+    <p class="said"></p>
+    <div class="row">
+      <button class="primary" data-act="partner">Show to partner</button>
+      <button class="quiet" data-act="undo">Undo</button>
+    </div>
+  </div>
+</template>
+
+<template id="tpl-ask">
+  <div class="card ask">
+    <p class="state">Did you say…</p>
+    <div class="choices"></div>
+    <button class="quiet" data-act="retry">None of these, say it again</button>
+  </div>
+</template>
+
+<script src="/static/app.js" type="module"></script>
+</body>
+</html>

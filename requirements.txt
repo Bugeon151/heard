@@ -1,0 +1,13 @@
+# torch/transformers pinned to the versions the test suite was run against
+torch==2.15.0
+transformers==5.27.0
+peft==0.22.0
+accelerate==1.16.0
+jiwer==4.0.0
+soundfile==0.14.0
+numpy>=1.26
+pytest>=8
+fastapi==0.165.2
+uvicorn==0.54.0
+python-multipart==0.0.32
+httpx==0.29.0

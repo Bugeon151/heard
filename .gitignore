@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.wav
+*.tar.bz2
+results/logs/
+results/**/predictions.jsonl
