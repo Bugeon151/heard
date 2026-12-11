@@ -8,6 +8,10 @@ Whisper did that for **62%** of utterances. Heard sends a sentence on its own
 only when it is very sure. Otherwise it shows its top three candidates and the
 user taps the right one, or says it again.
 
+![Heard asks instead of guessing](docs/ask.png)
+
+Demo video (2:49): https://youtu.be/BC0JUTmWJFs
+
 ## What it does
 
 - **Talk.** Tap, speak, tap. If the model is sure, the sentence is sent and read
@@ -38,6 +42,8 @@ on the other speakers only, targeting 95% precision.
 95% bootstrap interval for "message got across": 63.8–69.1% with 50 enrollment
 sentences, against 46.8–52.3% for Whisper small as is. Full tables:
 `results/g1/*/summary.md` and `results/g2/whisper-small/compare.md`.
+
+![The Verify view](docs/verify.png)
 
 ### What did not work
 
