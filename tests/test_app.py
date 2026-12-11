@@ -95,3 +95,20 @@ def test_verify_and_threshold_from_results(client, monkeypatch, tmp_path):
 def test_index_and_static(client):
     assert "Tap to talk" in client.get("/").text
     assert client.get("/static/app.js").status_code == 200
+
+
+def test_demo_is_off_by_default_then_lists_and_serves_clips(client, monkeypatch, tmp_path):
+    d = tmp_path / "demo"
+    d.mkdir()
+    (d / "clip1.wav").write_bytes(wav_bytes())
+    (d / "secret.wav").write_bytes(wav_bytes())
+    (d / "clips.json").write_text(json.dumps([{"file": "clip1.wav", "uid": "M02_x", "speaker": "M02", "said": "floor"}]))
+    monkeypatch.delenv("HEARD_DEMO_DIR", raising=False)
+    assert client.get("/api/demo").json() == {"clips": []}
+    assert client.get("/api/demo/clip1.wav").status_code == 404
+    monkeypatch.setenv("HEARD_DEMO_DIR", str(d))
+    assert client.get("/api/demo").json()["clips"][0]["said"] == "floor"
+    r = client.get("/api/demo/clip1.wav")
+    assert r.status_code == 200 and r.content[:4] == b"RIFF"
+    for bad in ("secret.wav", "clips.json", "clip9.wav"):
+        assert client.get(f"/api/demo/{bad}").status_code == 404

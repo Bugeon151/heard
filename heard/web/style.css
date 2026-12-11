@@ -78,6 +78,11 @@ main { max-width: 44rem; margin: 0 auto; padding: clamp(1.25rem, 4vw, 2.5rem) cl
 .history li { padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
 .history li.empty { color: var(--muted); }
 
+.said-note { color: var(--muted); margin: -0.75rem 0 1.5rem; min-height: 1.5em; }
+.demo { border-top: 1px solid var(--line); padding-top: 1rem; margin-bottom: 2rem; }
+.demo h2 { font-size: 1rem; font-weight: 600; color: var(--muted); margin: 0 0 0.25rem; }
+.demo .note { margin: 0 0 0.75rem; }
+
 /* Partner */
 #partner { display: grid; gap: 2rem; min-height: 70vh; align-content: center; }
 .partner-text {

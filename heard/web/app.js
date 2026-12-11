@@ -85,21 +85,27 @@ mic.addEventListener("click", async () => {
     return;
   }
   setMic("working", "Working");
+  await recognize(stopRec());
+});
+
+async function recognize(wavPromise) {
+  setMic("working", "Working");
   status.textContent = "Checking what you said.";
   try {
-    const wav = await stopRec();
     const fd = new FormData();
-    fd.append("audio", wav, "clip.wav");
+    fd.append("audio", await wavPromise, "clip.wav");
     const res = await fetch("/api/transcribe", { method: "POST", body: fd });
     const body = await res.json();
     if (!res.ok) throw new Error(body.detail || "Recognition failed.");
     body.decision === "send" ? sent(body.id, body.text) : ask(body);
+    return body;
   } catch (e) {
     status.textContent = `${e.message} Tap to try again.`;
+    return null;
   } finally {
     setMic("idle", "Tap to talk");
   }
-});
+}
 
 function feedback(id, action, text = null) {
   fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, action, text }) }).catch(() => {});
@@ -189,4 +195,36 @@ async function loadVerify() {
   $("#verify-table").replaceChildren(wrap);
 }
 
+/* ---------- demo clips (only when the server sets HEARD_DEMO_DIR) ---------- */
+const saidNote = $("#demo-said");
+
+async function loadDemo() {
+  const { clips = [] } = await fetch("/api/demo").then((r) => r.json()).catch(() => ({}));
+  if (!clips.length) return;
+  const list = $("#demo .clips");
+  clips.forEach((c, i) => {
+    const b = document.createElement("button");
+    b.className = "quiet";
+    b.textContent = `Play clip ${i + 1}`;
+    b.onclick = () => playClip(c);
+    list.append(b);
+  });
+  $("#demo").hidden = false;
+}
+
+async function playClip(c) {
+  if (state.rec || mic.dataset.state === "working") return;
+  const blob = await fetch(`/api/demo/${encodeURIComponent(c.file)}`).then((r) => r.blob());
+  result.replaceChildren();
+  saidNote.textContent = "";
+  setMic("working", "Playing");
+  status.textContent = `Playing a held-out clip from speaker ${c.speaker}.`;
+  const audio = new Audio(URL.createObjectURL(blob));
+  const ended = new Promise((r) => { audio.onended = r; audio.onerror = r; });
+  await audio.play().then(() => ended).catch(() => {});
+  await recognize(Promise.resolve(blob));
+  saidNote.textContent = `The speaker was reading: \u201c${c.said}\u201d`;
+}
+
 setMic("idle", "Tap to talk");
+loadDemo();

@@ -3,12 +3,14 @@
 HEARD_MODEL (default openai/whisper-small), HEARD_ADAPTER (optional LoRA dir),
 HEARD_THRESHOLD (auto-send posterior; default read from results, else 0.9),
 HEARD_SAVE_AUDIO=1 keeps clips and choices under HEARD_DATA for later personalization.
+HEARD_DEMO_DIR (optional) serves held-out test clips listed in its clips.json (see heard/demo.py).
 
 uvicorn heard.app:app --port 8000
 """
 import io
 import json
 import os
+import re
 import time
 import uuid
 from functools import lru_cache
@@ -118,6 +120,28 @@ def verify():
             s = json.loads(p.read_text())
             out.setdefault("zero_shot", {})[name] = {"overall": s["overall"], "auroc": s["auroc"]}
     return out
+
+
+DEMO_FILE = re.compile(r"clip\d{1,3}\.wav")
+
+
+def demo_dir() -> Path | None:
+    return Path(os.environ["HEARD_DEMO_DIR"]) if os.environ.get("HEARD_DEMO_DIR") else None
+
+
+@app.get("/api/demo")
+def demo():
+    d = demo_dir()
+    f = d / "clips.json" if d else None
+    return {"clips": json.loads(f.read_text()) if f and f.is_file() else []}
+
+
+@app.get("/api/demo/{name}")
+def demo_clip(name: str):
+    d = demo_dir()
+    if not d or not DEMO_FILE.fullmatch(name) or not (d / name).is_file():
+        raise HTTPException(404, "No such demo clip.")
+    return FileResponse(d / name, media_type="audio/wav")
 
 
 @app.get("/api/health")
