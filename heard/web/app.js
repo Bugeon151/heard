@@ -169,7 +169,7 @@ $("#say").onclick = () => state.history[0] && speak(state.history[0].text);
 
 /* ---------- verify ---------- */
 const NAMES = { "zero-shot": "Whisper as is", base: "Adapted to other speakers", k10: "+ 10 of your sentences", k25: "+ 25 of your sentences", k50: "+ 50 of your sentences" };
-const pct = (x) => (x == null || Number.isNaN(x) ? "–" : `${(100 * x).toFixed(1)}%`);
+const pct = (x) => (x == null || Number.isNaN(x) ? "–" : `${(100 * x).toFixed(x > 0 && x < 0.01 ? 2 : 1)}%`);
 
 async function loadVerify() {
   const data = await fetch("/api/verify").then((r) => r.json()).catch(() => ({}));
